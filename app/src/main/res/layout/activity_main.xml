@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingBottom="8dp">
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="240dp"
+                android:layout_height="180dp"
+                android:contentDescription="@string/logo_description"
+                android:scaleType="fitCenter"
+                android:src="@drawable/station_logo" />
+            <TextView
+                style="@style/RadioText"
+                android:layout_marginTop="8dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.08"
+                android:text="@string/app_name"
+                android:textSize="27sp" />
+            <TextView
+                style="@style/RadioHint"
+                android:layout_marginTop="6dp"
+                android:text="@string/station_tagline" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/live_status"
+            style="@style/RadioText"
+            android:layout_marginTop="10dp"
+            android:accessibilityLiveRegion="polite"
+            android:letterSpacing="0.15"
+            android:text="@string/checking"
+            android:textColor="@color/muted"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/artwork"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_marginTop="12dp"
+            android:contentDescription="@string/art_description"
+            android:scaleType="fitCenter"
+            android:visibility="gone" />
+        <TextView
+            android:id="@+id/now_playing"
+            style="@style/RadioText"
+            android:layout_marginTop="10dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/play"
+            style="@style/RadioButton"
+            android:layout_width="200dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="12dp"
+            android:enabled="false"
+            android:text="@string/play"
+            android:textSize="20sp" />
+        <TextView
+            android:id="@+id/playback_status"
+            style="@style/RadioText"
+            android:layout_marginTop="4dp"
+            android:accessibilityLiveRegion="polite"
+            android:text="@string/ready"
+            android:textColor="@color/blue"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/mute"
+                style="@style/RadioLink"
+                android:layout_width="88dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/mute" />
+            <SeekBar
+                android:id="@+id/volume"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/volume_description"
+                android:max="100"
+                android:progress="80" />
+            <TextView
+                android:id="@+id/volume_label"
+                style="@style/RadioHint"
+                android:layout_width="48dp" />
+        </LinearLayout>
+        <TextView style="@style/RadioHint" android:text="@string/background_hint" />
+
+        <TextView
+            style="@style/RadioHint"
+            android:layout_marginTop="24dp"
+            android:letterSpacing="0.15"
+            android:text="@string/stream_label" />
+        <TextView
+            android:id="@+id/stream_url"
+            style="@style/RadioText"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/url_background"
+            android:fontFamily="monospace"
+            android:text="@string/stream_url"
+            android:textColor="@color/blue"
+            android:textIsSelectable="true"
+            android:textSize="12sp" />
+        <Button
+            android:id="@+id/copy_url"
+            style="@style/RadioButton"
+            android:layout_marginTop="6dp"
+            android:text="@string/copy_url" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <Button android:id="@+id/open_player" style="@style/RadioLink" android:text="@string/open_player" />
+            <Button android:id="@+id/share" style="@style/RadioLink" android:text="@string/share" />
+        </LinearLayout>
+        <TextView
+            style="@style/RadioHint"
+            android:layout_marginTop="6dp"
+            android:text="@string/player_hint" />
+        <TextView
+            style="@style/RadioHint"
+            android:layout_marginTop="4dp"
+            android:text="@string/vlc_hint" />
+        <TextView
+            style="@style/RadioText"
+            android:layout_marginTop="20dp"
+            android:text="@string/broadcast_note"
+            android:textColor="@color/green"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <Button android:id="@+id/website" style="@style/RadioLink" android:text="@string/website" />
+            <Button android:id="@+id/refresh" style="@style/RadioLink" android:text="@string/refresh" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

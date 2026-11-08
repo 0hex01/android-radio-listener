@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">0hex01 RADIO</string>
+    <string name="logo_description">0hex01 station logo</string>
+    <string name="art_description">Current track artwork</string>
+    <string name="station_tagline">Independent radio. Whenever we feel like it.</string>
+    <string name="checking">CHECKING</string>
+    <string name="play">▶  play</string>
+    <string name="stop">■  stop</string>
+    <string name="ready">ready</string>
+    <string name="mute">mute</string>
+    <string name="unmute">unmute</string>
+    <string name="volume_description">Playback volume</string>
+    <string name="volume_percent">%1$d%%</string>
+    <string name="stream_url">https://radio.primarymail.org/0hex01.mp3</string>
+    <string name="stream_label">THE STREAM</string>
+    <string name="copy_url">copy stream URL</string>
+    <string name="copied">Stream URL copied</string>
+    <string name="open_player">open in player</string>
+    <string name="share">share</string>
+    <string name="website">website ↗</string>
+    <string name="refresh">refresh</string>
+    <string name="player_hint">Also works in VLC, mpv, or any player that opens a stream URL.</string>
+    <string name="vlc_hint">VLC mobile: More → New stream → paste URL</string>
+    <string name="broadcast_note">We broadcast when I feel like it so if you ain’t hearing anything that means I ain’t doing anything!</string>
+    <string name="background_hint">Keep listening with your screen off.</string>
+    <string name="no_player">No compatible player found. Install VLC or copy the stream URL.</string>
+    <string name="no_browser">No browser found.</string>
+    <string name="no_share">No sharing app found. You can copy the stream URL instead.</string>
+    <string name="offline_hint">The station is offline. Try again when it’s live.</string>
+    <string name="notification_channel">Radio playback</string>
+    <string name="player_disconnected">player disconnected — reopen the app</string>
+</resources>
